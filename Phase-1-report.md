@@ -2,10 +2,7 @@
 <hr>
 
 <br><br>
-# Massive open online course (MOOC) web application
-***
 # Project of the Principle of Big Data
-***
 ## Report Content
 1. Project Describtion
 1. Objectives
